@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MyPortfolio</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MyPortfolio.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</head>
+<body>
+    <header>
+    </header>
+    <div class="container">
+            @RenderBody()
+    </div>
+
+    <div class="side-bar">
+        <div class="logo">HL</div>
+
+        <div class="elements-sidebar">
+
+            <div class="elements-sidebar">
+
+                <i class="bi bi-info-lg scroll-btn" data-target="infoSection" data-tooltip="Info"></i>
+
+                <i class="bi bi-person-badge scroll-btn" data-target="aboutSection" data-tooltip="About"></i>
+
+                <i class="bi bi-motherboard text-black scroll-btn" data-target="skillsSection" data-tooltip="Skills"></i>
+
+                <i class="bi bi-person-lines-fill scroll-btn" data-target="contactSection" data-tooltip="Contact"></i>
+
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <div class="right-sideBar">
+        <div class="right-elements">
+
+            <a href="https://www.facebook.com/hers.chelle.54">
+                <i class="bi bi-facebook text-black"></i>
+            </a>
+
+            <a href="https://www.instagram.com/herssschelleee/">
+                <i class="bi bi-instagram  text-black"></i>
+            </a>
+
+            <a href="https://github.com/Herschelle1011">
+                <i class="bi bi-github  text-black "></i>
+            </a>
+
+            <a href="http://t.me/Herschelle101">
+                <i class="bi bi-telegram text-black"></i>
+            </a>
+        </div>
+    </div>
+  
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+
+    <footer class="bg-dark text-light mt-5">
+        <div class="container py-4">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-uppercase">MyPortfolio</h5>
+                    <p class="small">
+                        Personal portfolio showcasing my projects, skills,
+                        and contact information.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-uppercase">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#infoSection" class="text-light text-decoration-none">Info</a></li>
+                        <li><a href="#aboutSection" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="#skillsSection" class="text-light text-decoration-none">Skills</a></li>
+                        <li><a href="#contactSection" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-uppercase">Follow Me</h5>
+                    <a href="https://www.facebook.com/hers.chelle.54" class="text-light me-3">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/herssschelleee/" class="text-light me-3">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://github.com/Herschelle1011" class="text-light me-3">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="http://t.me/Herschelle101" class="text-light">
+                        <i class="bi bi-telegram"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="text-center bg-black py-2">
+            <small>
+                © @DateTime.Now.Year Herschelle Libradilla. All Rights Reserved.
+            </small>
+        </div>
+    </footer>
+
+</body>
+</html>
