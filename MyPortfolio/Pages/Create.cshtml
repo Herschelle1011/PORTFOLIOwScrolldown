@@ -1,0 +1,41 @@
+﻿@page
+@model MyPortfolio.Pages.Projects.CreateModel
+@{
+    ViewData["Title"] = "Create Project";
+}
+
+<h2>Create Project</h2>
+
+<form method="post" enctype="multipart/form-data">
+    <div>
+        <label asp-for="Project.ProjectName"></label>
+        <input asp-for="Project.ProjectName" placeholder="Project Name" class="form-control"/>
+        <span asp-validation-for="Project.ProjectName" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Project.Repository"></label>
+        <input asp-for="Project.Repository" placeholder="Repository" class="form-control"/>
+        <span asp-validation-for="Project.Repository" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Project.Link"></label>
+        <input asp-for="Project.Link" placeholder="Project Link" class="form-control"/>
+        <span asp-validation-for="Project.Link" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label>Upload Image:</label>
+        <input asp-for="ImageFile" type="file" class="form-control"/>
+    </div>
+
+    <div style="margin-top:15px;">
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a asp-page="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

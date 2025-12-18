@@ -9,57 +9,69 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MyPortfolio
 build_property.RootNamespace = MyPortfolio
-build_property.ProjectDir = D:\Downloads\MyPortfolio-main\MyPortfolio\
+build_property.ProjectDir = C:\Users\ACT-STUDENT\Source\Repos\PORTFOLIOwScrolldown\MyPortfolio\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\Downloads\MyPortfolio-main\MyPortfolio
+build_property.MSBuildProjectDirectory = C:\Users\ACT-STUDENT\Source\Repos\PORTFOLIOwScrolldown\MyPortfolio
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/About.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/About.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Contact.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Contact.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Error.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Index.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Privacy.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/MyProject.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlQcm9qZWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Shared/Contact.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Projects/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVjdHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Shared/Contact.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXENvbnRhY3QuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Skills.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Skills.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2tpbGxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/_ViewImports.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/_ViewStart.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/Downloads/MyPortfolio-main/MyPortfolio/Pages/Shared/_Layout.cshtml]
+[C:/Users/ACT-STUDENT/Source/Repos/PORTFOLIOwScrolldown/MyPortfolio/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-cp3gxeds9i

@@ -1,0 +1,28 @@
+﻿@page
+@model MyPortfolio.Pages.MyProjectModel
+@{
+}
+
+<h2>Projects List</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Repository</th>
+            <th>Link</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+<tr>
+    <td>@Model.MyProject.ProjectName</td>
+    <td>@Model.MyProject.Repository</td>
+    <td>@Model.MyProject.Link</td>
+</tr>
+
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-page="Create" class="btn btn-primary">Add New Project</a>

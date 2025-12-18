@@ -1,0 +1,39 @@
+﻿@page
+@model MyPortfolio.Pages.Projects.IndexModel
+@using MyPortfolio.Models
+
+<h2>Projects List</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Repository</th>
+            <th>Link</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var project in Model.Projects)
+        {
+            <tr>
+                <td>@project.ProjectName</td>
+                <td>@project.Repository</td>
+                <td>@project.Link</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(project.ImagePath))
+                    {
+                        <img src="/images/@project.ImagePath" width="80" />
+                    }
+                </td>
+                <td>
+                    <a asp-page="Edit" asp-route-id="@project.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-page="Delete" asp-route-id="@project.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-page="/Create" class="btn btn-primary mt-2">Add New Project</a>
